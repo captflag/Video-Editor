@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "video-editor-expo",
+    "slug": "video-editor-expo",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "platforms": ["web"],
+    "web": {
+      "bundler": "webpack"
+    }
+  }
+}
